@@ -14,7 +14,7 @@ There is no external wavefunction imposed. All dynamics emerge **purely from the
 
 ## How Does It Work?
 
-At zero entropy, the Bitwave is a string of identical bits (e.g. `"000000"`). As bits flip, structure emerges. Interference, superposition, and amplitude variation are interpreted from patterns in the bitstring, not from a separately imposed Hilbert space.
+At zero entropy, the Bitwave is a string of identical bits (e.g. `"000000"`). As entropy increases, structure emerges. Interference, superposition, and amplitude variation are interpreted from patterns in the bitstring, not from a separately imposed Hilbert space.
 
 Key properties:
 
@@ -22,15 +22,4 @@ Key properties:
 - **Phase**: Emerges from local differences between blocks.
 - **Entropy**: Computed from pattern complexity (e.g., Shannon entropy).
 - **Resolution**: Increases naturally as entropy rises; not externally imposed.
-
-## Why Is This Powerful?
-
-It removes the need for predefined physics. Instead:
-
-- Reality begins as pure information (`""` or `"000..."`)
-- Physics emerges as an *interpretation* of structured information
-- The Bitwave is the minimal simulation-compatible unit of physical description
-
-This perspective aligns with your foundational principle:  
-> *All that exists is information. Physics is a readable pattern.*
 
