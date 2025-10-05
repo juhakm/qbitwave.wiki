@@ -97,7 +97,7 @@ psi_t = qn.evaluate(0.2, t=0.5)
 
 # Compute probability (Born rule analog)
 P = qn.probability(0.2, t=0.5)
-
+```
 
 ## Images
 ![Emergence of waves](images/qbitwave.png)
