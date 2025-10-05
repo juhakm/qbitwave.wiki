@@ -1,77 +1,99 @@
-# The QBitwave Project: Emergence from Entropy
+# QBitwave: Emergent Information-Theoretic Wavefunctions
 
-The **QBitwave** unifies the **classical bitstring** and the **quantum wavefunction** into a single, information-theoretic entity.  
-It is both discrete and continuous — a bit-level substrate that *produces* a smooth, emergent wavefunction from its own internal structure.
-
-
-## What Is a QBitwave?
-
-A **QBitwave** is a finite binary string that, when interpreted through an informational lens, gives rise to:
-
-- Complex **amplitudes** and **phases** (via internal encoding)
-- **Probabilistic** and **wave-like** behavior  
-- **Entropic evolution** over time
-- **Emergent resolution** — detail grows naturally with entropy
-
-There is no external Hilbert space.  
-The wavefunction is **not imposed** — it *emerges* directly from the bitstring’s structure.
+The **QBitwave** project unifies classical bitstrings and emergent wavefunctions into a single, information-centric framework.  
+From raw binary data, complex amplitudes, phases, and probabilistic dynamics naturally emerge.  
+The multidimensional extension, **QBitwaveND**, allows these structures to evolve dynamically in time, forming a complete informational pipeline.
 
 
+## Core Concept
 
-## How It Works
+### QBitwave
 
-At **zero entropy**, the QBitwave is perfectly uniform (`000000...` or `111111...`), representing a pure, structureless state.
+`QBitwave` treats the wavefunction as an **emergent, information-theoretic object**.  
+A finite bitstring encodes a discretized wavefunction, which can be reconstructed as normalized complex amplitudes — the **minimal program reproducing the bitstring** (Kolmogorov complexity perspective).
 
-As bits flip or are restructured, patterns arise — and from these patterns, smooth amplitude variations and phase relationships emerge.  
-The QBitwave framework interprets these patterns as *self-generated wavefunctions.*
+**Fundamental principles:**
 
-### Core Principles
+- Compression = quantum probability amplitude = predictability
+- Smooth, regular data compresses well → high amplitude in few Fourier components (low entropy)
+- Random/noisy data is incompressible → low amplitude concentration
+- Wavefunction = minimal program reproducing the bitstring
 
-| Concept | Description |
-|----------|-------------|
-| **Amplitude** | Derived from contiguous bit-blocks interpreted as signed real values in `[-1,1)`. |
-| **Phase** | Emerges from local differences and correlations across blocks. |
-| **Entropy** | Computed from both the bit-level (syntactic) and amplitude-level (wavefunction) distributions. |
-| **Compressibility** | Fourier-domain measure of structure and predictability. |
-| **Resolution** | Not fixed — increases with informational richness (entropy). |
+**Features:**
 
-All transformations — mutation, interference, or structural evolution — act purely on the bitstring.  
-The resulting amplitudes are *interpreted*, not imposed.
+- Forward mapping: wavefunction → bitstring
+- Reverse mapping: bitstring → minimal wavefunction
+- Block-size selection via entropy maximization
+- Shannon entropy computation
+- Fourier-based compressibility measure reflecting structure
+
+
+### QBitwaveND
+
+`QBitwaveND` generalizes `QBitwave` to **N-dimensional continuous fields** and allows **dynamical evolution in time**.  
+
+| Conceptual Relation |
+|--------------------|
+| `QBitwave` → Emergence: bitstring → ψ(x) |
+| `QBitwaveND` → Evolution: ψ(x) → ψ(x, t) |
+
+`QBitwaveND` applies unitary, physically motivated evolution consistent with the **Schrödinger free-particle dispersion relation**, but framed entirely **informationally**:
+
+1. Take N-dimensional complex amplitude array ψ(x₁, x₂, …, xₙ)
+2. Compute Fourier transform:  
+   ψ̃(k) = FFT[ψ(x)] / ∏ shape
+3. Apply time evolution in frequency space:  
+   ψ̃(k, t) = ψ̃(k) · exp(-i·ω(k)·t), where ω(k) = (ħ |k|²) / 2m
+4. Inverse transform to get ψ(x, t)
+
+**Interpretation:**
+
+- Time is an informational parameter — the **phase evolution of encoded structure**
+- Bridges algorithmic information (Kolmogorov domain) and spacetime dynamics (Fourier domain)
+- Provides **unitary time evolution over emergent informational geometry**, extending static ψ(x) of `QBitwave` to ψ(x, t)
+
+**Attributes:**
+
+- `amplitudes` : N-dimensional complex array ψ(x) at t=0  
+- `shape` : spatial dimensions of the array  
+- `ndim` : number of spatial dimensions  
+- `fft_coeffs` : normalized Fourier coefficients ψ̃(k)  
+- `freqs` : per-axis frequency arrays  
+- `mass` : effective mass parameter (ħk² / 2m)  
+- `c` : speed of light (for optional relativistic corrections)  
+- `hbar` : reduced Planck constant
+
+**Key Methods:**
+
+- `from_array(data_array)` : construct from existing N-D array  
+- `from_qbitwave(qb: QBitwave)` : create N-D field from a 1D informational wavefunction  
+- `time_evolve_coeffs(t)` : return Fourier coefficients after time evolution  
+- `evaluate(*coords, t=0.0)` : compute ψ(x, t) at arbitrary coordinates  
+- `probability(*coords, t=0.0)` : return |ψ(x, t)|² (Born-rule analog)  
 
 
 ## Why It Matters
 
-The QBitwave eliminates the need for predefined physics.  
-Instead, **reality begins as pure information**, and physical laws *emerge as statistical regularities* within that information.
-
-- There is no fundamental distinction between “data” and “wavefunction.”  
-- The universe can be viewed as the continuous unfolding of structured information - wavefunction and its discretized equivalence bitstrings.
-- Complexity, probability, and geometry all arise from information itself.
+- Removes the need for predefined physics: the wavefunction emerges **from information alone**  
+- Bitstring = minimal unit of physical description  
+- Amplitudes, phases, probability, and dynamics all derive from the **internal structure of the bitstring**  
+- QBitwave → static emergence, QBitwaveND → dynamic evolution, together forming a **complete informational pipeline**
 
 
 
-## Recent Developments
-
-The latest version (2025) introduces:
-
-- **Wave-preserving reconstruction** — consecutive bits are decoded into ordered real amplitudes, preserving the spatial continuity of the original data.
-- **Dynamic bitstring updates** via `set_bitstring()`, enabling smooth reanalysis when information changes.
-- **Interactive sine-wave emergence demo** (`examples/increasing_entropy.py`), showing how a smooth bit-encoded wave evolves as higher frequencies are introduced.
-- **Entropy and compressibility tracking** during evolution.
-- **Fourier-based structure detection**, linking entropy collapse to geometric singularities (in theoretical applications).
-
-
-## Example: Emergent Sine Wave
+## 🌀 Example Usage
 
 ```python
-from qbitwave import QBitwave
-from qbitwave.examples.increasing_entropy import sine_bitstring
+from qbitwave import QBitwave, QBitwaveND
 
-num_samples = 256
-basis_size = 16
-bitstring = sine_bitstring(num_samples, basis_size, freqs=[1])
+# Create a 1D informational wavefunction
+qb = QBitwave("010110110001")
 
-qbit = QBitwave(bitstring=bitstring, fixed_basis_size=basis_size)
+# Lift it to N-dimensional dynamic field
+qn = QBitwaveND.from_qbitwave(qb)
 
-# Reconstruct and visualize amplitudes
-amps = qbit.get_amplitudes()
+# Evaluate amplitude at x=0.2, t=0.5
+psi_t = qn.evaluate(0.2, t=0.5)
+
+# Compute probability (Born rule analog)
+P = qn.probability(0.2, t=0.5)
