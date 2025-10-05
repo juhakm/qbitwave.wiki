@@ -100,7 +100,7 @@ P = qn.probability(0.2, t=0.5)
 ```
 
 ## Images
-![Emergence of waves](images/qbitwave.png)
-![Compressibility](images/compressibility.png)
-![Compressibility and Entropy](images/compressibility_entoropy.png)
-![Photon](images/photon_heatmap.png)
+<img width="1299" height="599" alt="image" src="https://github.com/user-attachments/assets/e5f3ef52-d9f2-4f37-85db-2d6b57f79a73" />
+<img width="639" height="479" alt="image" src="https://github.com/user-attachments/assets/47e1f2e7-eed9-4691-b1fd-755d102ca258" />
+<img width="4800" height="3600" alt="image" src="https://github.com/user-attachments/assets/f050919b-1dd8-401a-9baf-0458076821da" />
+<img width="999" height="599" alt="image" src="https://github.com/user-attachments/assets/8cb1b3c6-42dd-4db0-8a4e-aedbbdc5d7ef" />
