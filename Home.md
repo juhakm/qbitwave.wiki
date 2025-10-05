@@ -1,35 +1,77 @@
-# The QBitwave: Emergence from Entropy
+# The QBitwave Project: Emergence from Entropy
 
-The `QBitwave` combines both the classical bitstring and the quantum wavefunction, fusing them into a single emergent entity.
+The **QBitwave** unifies the **classical bitstring** and the **quantum wavefunction** into a single, information-theoretic entity.  
+It is both discrete and continuous — a bit-level substrate that *produces* a smooth, emergent wavefunction from its own internal structure.
 
-## What is a QBitwave?
 
-A **Bitwave** is a finite binary string that, through internal structure alone, gives rise to:
+## What Is a QBitwave?
 
-- Complex amplitudes (via internal encoding)
-- Phase relationships
-- Probabilistic behavior
-- Entropic growth over time
-- Emergent resolution (precision scales with entropy)
+A **QBitwave** is a finite binary string that, when interpreted through an informational lens, gives rise to:
 
-There is no external wavefunction imposed. All dynamics emerge **purely from the bit pattern**.
+- Complex **amplitudes** and **phases** (via internal encoding)
+- **Probabilistic** and **wave-like** behavior  
+- **Entropic evolution** over time
+- **Emergent resolution** — detail grows naturally with entropy
 
-## How Does It Work?
+There is no external Hilbert space.  
+The wavefunction is **not imposed** — it *emerges* directly from the bitstring’s structure.
 
-At zero entropy, the QBitwave is a string of identical bits (e.g. `"000000"`). As bits flip, structure emerges. Interference, superposition, and amplitude variation are interpreted from patterns in the bitstring, not from a separately imposed Hilbert space.
 
-Key properties:
 
-- **Amplitude**: Derived from blockwise structure within the bitstring.
-- **Phase**: Emerges from local differences between blocks.
-- **Entropy**: Computed from pattern complexity (e.g., Shannon entropy).
-- **Resolution**: Increases naturally as entropy rises; not externally imposed.
+## How It Works
 
-## Why Is This Powerful?
+At **zero entropy**, the QBitwave is perfectly uniform (`000000...` or `111111...`), representing a pure, structureless state.
 
-It removes the need for predefined physics. Instead:
+As bits flip or are restructured, patterns arise — and from these patterns, smooth amplitude variations and phase relationships emerge.  
+The QBitwave framework interprets these patterns as *self-generated wavefunctions.*
 
-- Reality begins as pure information (`""` or `"000..."`)
-- Physics emerges as an *interpretation* of structured information
-- The Bitwave is the minimal unit of physical description
+### Core Principles
 
+| Concept | Description |
+|----------|-------------|
+| **Amplitude** | Derived from contiguous bit-blocks interpreted as signed real values in `[-1,1)`. |
+| **Phase** | Emerges from local differences and correlations across blocks. |
+| **Entropy** | Computed from both the bit-level (syntactic) and amplitude-level (wavefunction) distributions. |
+| **Compressibility** | Fourier-domain measure of structure and predictability. |
+| **Resolution** | Not fixed — increases with informational richness (entropy). |
+
+All transformations — mutation, interference, or structural evolution — act purely on the bitstring.  
+The resulting amplitudes are *interpreted*, not imposed.
+
+
+## Why It Matters
+
+The QBitwave eliminates the need for predefined physics.  
+Instead, **reality begins as pure information**, and physical laws *emerge as statistical regularities* within that information.
+
+- There is no fundamental distinction between “data” and “wavefunction.”  
+- The universe can be viewed as the continuous unfolding of structured information - wavefunction and its discretized equivalence bitstrings.
+- Complexity, probability, and geometry all arise from information itself.
+
+
+
+## Recent Developments
+
+The latest version (2025) introduces:
+
+- **Wave-preserving reconstruction** — consecutive bits are decoded into ordered real amplitudes, preserving the spatial continuity of the original data.
+- **Dynamic bitstring updates** via `set_bitstring()`, enabling smooth reanalysis when information changes.
+- **Interactive sine-wave emergence demo** (`examples/increasing_entropy.py`), showing how a smooth bit-encoded wave evolves as higher frequencies are introduced.
+- **Entropy and compressibility tracking** during evolution.
+- **Fourier-based structure detection**, linking entropy collapse to geometric singularities (in theoretical applications).
+
+
+## Example: Emergent Sine Wave
+
+```python
+from qbitwave import QBitwave
+from qbitwave.examples.increasing_entropy import sine_bitstring
+
+num_samples = 256
+basis_size = 16
+bitstring = sine_bitstring(num_samples, basis_size, freqs=[1])
+
+qbit = QBitwave(bitstring=bitstring, fixed_basis_size=basis_size)
+
+# Reconstruct and visualize amplitudes
+amps = qbit.get_amplitudes()
